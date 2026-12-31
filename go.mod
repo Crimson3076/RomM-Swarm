@@ -1,6 +1,6 @@
 module github.com/Crimson3076/RomM-Swarm
 
-go 1.24
+go 1.25.0
 
 // Phase 0 is deliberately dependency-free. The verification harness, protocol
 // types, and RomM capability probe are all built on the standard library so the
@@ -16,7 +16,7 @@ require (
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
 	github.com/jackc/puddle/v2 v2.2.2 // indirect
-	golang.org/x/sync v0.13.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.32.0 // indirect
-	golang.org/x/text v0.24.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
